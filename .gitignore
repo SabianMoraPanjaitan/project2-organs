@@ -1,0 +1,8 @@
+build/
+.cache/
+results/*
+!results/.gitkeep
+*.stl
+*.dcm
+*.nii
+*.nii.gz
