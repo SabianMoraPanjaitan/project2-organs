@@ -6,6 +6,8 @@ Research only, not for treatment planning.
 
 **Status:** planning. The code here is still the Geant4 B1 example, set up as a starting point.
 
+The full plan is in [BRIEF.md](BRIEF.md).
+
 ## Build and run
 
 Needs Geant4 11.4 with visualization.
